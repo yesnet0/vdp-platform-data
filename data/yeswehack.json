@@ -1,135 +1,23 @@
 {
-  "scraped_at": "2026-12-02T02:18:26.376Z",
+  "scraped_at": "2026-12-03T02:19:04.419Z",
   "platform": "yeswehack",
-  "total_programs": 51,
+  "total_programs": 50,
   "programs": [
     {
-      "id": "yeswehack:decathlon",
+      "id": "yeswehack:thuringer-aufbaubank-bug-bounty-program",
       "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/decathlon",
-      "organization_name": "DECATHLON",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 50,
-        "max": 2500,
-        "currency": "EUR",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:komoju-public-bug-bounty-program",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/komoju-public-bug-bounty-program",
-      "organization_name": "KOMOJU - Public Bug Bounty Program",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 5,
-        "max": 7000,
-        "currency": "USD",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
-      "organization_name": "Programme de prime aux bogues du Gouvernement du Québec",
+      "program_url": "https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program",
+      "organization_name": "Thüringer Aufbaubank Bug Bounty Program",
       "contact_urls": [],
       "category": "bug_bounty",
       "rewards": {
         "min": 50,
         "max": 2000,
-        "currency": "USD",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:louis-vuitton-malletier-public-bug-bounty-program",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program",
-      "organization_name": "Louis Vuitton Malletier - Public Bug Bounty Program",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 50,
-        "max": 5000,
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:grw-trading-fze-bug-bounty-program",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/grw-trading-fze-bug-bounty-program",
-      "organization_name": "GRW Trading FZE - Open Bug Bounty Program",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 50,
-        "max": 3000,
-        "currency": "EUR",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:vidaxl-services-open-bug-bounty-program",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program",
-      "organization_name": "vidaXL Services - Open Bug Bounty Program",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 50,
-        "max": 3000,
-        "currency": "EUR",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:sante-publique-france-bugbounty-public-program",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program",
-      "organization_name": "Santé Publique France Bug Bounty Program",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 50,
-        "max": 1500,
-        "currency": "EUR",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:expressvpn-bug-bounty-program",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/expressvpn-bug-bounty-program",
-      "organization_name": "ExpressVPN - Bug Bounty Program",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 50,
-        "max": 2500,
-        "currency": "USD",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:telenor-sweden-public-bug-bounty-program",
@@ -144,8 +32,120 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
+    },
+    {
+      "id": "yeswehack:decathlon",
+      "platform": "yeswehack",
+      "program_url": "https://yeswehack.com/programs/decathlon",
+      "organization_name": "DECATHLON",
+      "contact_urls": [],
+      "category": "bug_bounty",
+      "rewards": {
+        "min": 50,
+        "max": 2500,
+        "currency": "EUR",
+        "offers_bounties": true
+      },
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
+    },
+    {
+      "id": "yeswehack:programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
+      "platform": "yeswehack",
+      "program_url": "https://yeswehack.com/programs/programmes-de-primes-aux-bogues-du-gouvernement-du-quebec-cgcd",
+      "organization_name": "Programme de prime aux bogues du Gouvernement du Québec",
+      "contact_urls": [],
+      "category": "bug_bounty",
+      "rewards": {
+        "min": 50,
+        "max": 2000,
+        "currency": "USD",
+        "offers_bounties": true
+      },
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
+    },
+    {
+      "id": "yeswehack:louis-vuitton-malletier-public-bug-bounty-program",
+      "platform": "yeswehack",
+      "program_url": "https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program",
+      "organization_name": "Louis Vuitton Malletier - Public Bug Bounty Program",
+      "contact_urls": [],
+      "category": "bug_bounty",
+      "rewards": {
+        "min": 50,
+        "max": 5000,
+        "currency": "EUR",
+        "offers_bounties": true
+      },
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
+    },
+    {
+      "id": "yeswehack:grw-trading-fze-bug-bounty-program",
+      "platform": "yeswehack",
+      "program_url": "https://yeswehack.com/programs/grw-trading-fze-bug-bounty-program",
+      "organization_name": "GRW Trading FZE - Open Bug Bounty Program",
+      "contact_urls": [],
+      "category": "bug_bounty",
+      "rewards": {
+        "min": 50,
+        "max": 3000,
+        "currency": "EUR",
+        "offers_bounties": true
+      },
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
+    },
+    {
+      "id": "yeswehack:vidaxl-services-open-bug-bounty-program",
+      "platform": "yeswehack",
+      "program_url": "https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program",
+      "organization_name": "vidaXL Services - Open Bug Bounty Program",
+      "contact_urls": [],
+      "category": "bug_bounty",
+      "rewards": {
+        "min": 50,
+        "max": 3000,
+        "currency": "EUR",
+        "offers_bounties": true
+      },
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
+    },
+    {
+      "id": "yeswehack:sante-publique-france-bugbounty-public-program",
+      "platform": "yeswehack",
+      "program_url": "https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program",
+      "organization_name": "Santé Publique France Bug Bounty Program",
+      "contact_urls": [],
+      "category": "bug_bounty",
+      "rewards": {
+        "min": 50,
+        "max": 1500,
+        "currency": "EUR",
+        "offers_bounties": true
+      },
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
+    },
+    {
+      "id": "yeswehack:expressvpn-bug-bounty-program",
+      "platform": "yeswehack",
+      "program_url": "https://yeswehack.com/programs/expressvpn-bug-bounty-program",
+      "organization_name": "ExpressVPN - Bug Bounty Program",
+      "contact_urls": [],
+      "category": "bug_bounty",
+      "rewards": {
+        "min": 50,
+        "max": 2500,
+        "currency": "USD",
+        "offers_bounties": true
+      },
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:dana-bug-bounty-program",
@@ -160,8 +160,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:toom-baumarkt-gmbh-bug-bounty-program",
@@ -176,8 +176,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:infomaniak-bug-bounty-program",
@@ -192,8 +192,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:govtech-vulnerability-disclosure-programme-policy",
@@ -208,8 +208,8 @@
         "currency": "USD",
         "offers_bounties": false
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:vfs-global-bug-bounty-program",
@@ -224,8 +224,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:zecible-public-bug-bounty-program",
@@ -240,8 +240,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:boursobank-bug-bounty-program",
@@ -256,8 +256,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:doctolib-public-bug-bounty-program",
@@ -272,8 +272,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:harman-international-web-applications",
@@ -288,8 +288,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:mediamarktsaturn-bug-bounty-program",
@@ -304,8 +304,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:outscale",
@@ -320,8 +320,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:dojo",
@@ -336,8 +336,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:cyberghost-bug-bounty-program",
@@ -352,8 +352,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:otto-de-bug-bounty",
@@ -368,24 +368,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
-    },
-    {
-      "id": "yeswehack:thuringer-aufbaubank-bug-bounty-program",
-      "platform": "yeswehack",
-      "program_url": "https://yeswehack.com/programs/thuringer-aufbaubank-bug-bounty-program",
-      "organization_name": "Thüringer Aufbaubank Bug Bounty Program",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": 50,
-        "max": 3500,
-        "currency": "EUR",
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:vincisa-public-program",
@@ -400,8 +384,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:bug-bounty-program-blablacar",
@@ -416,8 +400,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:ezviz-bug-bounty-program",
@@ -432,8 +416,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:onedoc-sa-bug-bounty-program",
@@ -448,8 +432,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:pine-labs-bug-bounty-program",
@@ -464,8 +448,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:swiss-post",
@@ -480,8 +464,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:kiteworks-public-bug-bounty-program-1",
@@ -496,8 +480,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:datadome-bot-bounty",
@@ -512,8 +496,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:swiss-post-evoting",
@@ -528,8 +512,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:atg-public-bug-bounty-program",
@@ -544,8 +528,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:bookbeat",
@@ -560,8 +544,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:private-internet-access-bug-bounty-program",
@@ -576,8 +560,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:tencent-bug-bounty-program",
@@ -592,8 +576,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:teamviewer-bounty-program",
@@ -608,8 +592,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:moneybox-bug-bounty",
@@ -624,8 +608,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:mon-espace-sante-mes",
@@ -640,8 +624,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:dossier-medical-partage-program",
@@ -656,8 +640,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:datadome-bug-bounty",
@@ -672,8 +656,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:harman-international-public-bug-bounty",
@@ -688,8 +672,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:swapcard",
@@ -704,8 +688,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:paddle-com-public-bug-bounty-program",
@@ -720,8 +704,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:ovh",
@@ -736,8 +720,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:imou-public-bug-bounty-program",
@@ -752,8 +736,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:maya-public-bug-bounty-program",
@@ -768,8 +752,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:ooredoo-qpsc-bug-bounty-program",
@@ -784,8 +768,8 @@
         "currency": "USD",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:yes-we-hack",
@@ -800,8 +784,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     },
     {
       "id": "yeswehack:sogexia",
@@ -816,8 +800,8 @@
         "currency": "EUR",
         "offers_bounties": true
       },
-      "last_updated": "2026-12-02T02:18:24.575Z",
-      "discovered_at": "2026-12-02T02:18:24.575Z"
+      "last_updated": "2026-12-03T02:19:02.652Z",
+      "discovered_at": "2026-12-03T02:19:02.652Z"
     }
   ]
 }
