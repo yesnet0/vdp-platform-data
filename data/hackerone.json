@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24T02:12:28.418Z",
+  "scraped_at": "2026-12-25T02:12:43.971Z",
   "platform": "hackerone",
-  "total_programs": 427,
+  "total_programs": 424,
   "programs": [
     {
       "id": "hackerone:verisk_vdp",
@@ -16,8 +16,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:omarchy",
@@ -32,8 +32,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:xp_inc_vdp",
@@ -48,8 +48,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nebius_ai_vdp",
@@ -64,8 +64,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:common_codes",
@@ -80,8 +80,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:gcash_vdp",
@@ -96,8 +96,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:coindcx_vdp",
@@ -112,8 +112,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:smartsheet_vdp",
@@ -128,8 +128,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:assa_abloy_americas",
@@ -144,8 +144,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:prism_vdp",
@@ -160,8 +160,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wolt",
@@ -176,8 +176,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:agoda-public",
@@ -192,8 +192,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:anthropic-model-safety",
@@ -208,8 +208,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:epicgames-vdp",
@@ -224,8 +224,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:omnicell",
@@ -240,8 +240,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:aegean_airlines_vdp",
@@ -256,8 +256,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:phonepe_vdp",
@@ -272,8 +272,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:vanguard",
@@ -288,8 +288,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mcgrawhill",
@@ -304,8 +304,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:clear_street_vdp",
@@ -320,8 +320,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:discover-vdp",
@@ -336,8 +336,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:live_nation",
@@ -352,8 +352,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:getyourguide_vdp",
@@ -368,8 +368,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:essity",
@@ -384,8 +384,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tbs-sct",
@@ -400,8 +400,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bose_vdp",
@@ -416,8 +416,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mod_supply_chain_vdp",
@@ -432,8 +432,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:anduril_industries",
@@ -448,8 +448,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:cognition",
@@ -464,8 +464,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tines_automation_vdp",
@@ -480,8 +480,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:taxwell-vdp",
@@ -496,8 +496,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:luminor",
@@ -512,8 +512,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:twilio",
@@ -528,8 +528,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mufg-vdp",
@@ -544,8 +544,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bankunited",
@@ -560,8 +560,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mueller_water_products_vdp",
@@ -576,8 +576,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hexagon_vdp",
@@ -592,8 +592,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:doordash",
@@ -608,8 +608,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:henkel_vdp",
@@ -624,8 +624,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:robinhood_markets",
@@ -640,8 +640,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:robinhood",
@@ -656,8 +656,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:docusign",
@@ -672,8 +672,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:british_airways_vdp",
@@ -688,8 +688,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:regions_financial",
@@ -704,8 +704,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:1win_com",
@@ -720,8 +720,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:citi_group",
@@ -736,8 +736,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tucows_vdp",
@@ -752,8 +752,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:banco_plata",
@@ -768,8 +768,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:netscaler_public_program",
@@ -784,8 +784,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hack_the_box",
@@ -800,8 +800,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:meesho_bbp",
@@ -816,8 +816,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:kaseya",
@@ -832,8 +832,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:lovable-vdp",
@@ -848,8 +848,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:braze_inc",
@@ -864,8 +864,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:coupang",
@@ -880,8 +880,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hyland_software",
@@ -896,8 +896,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hertz",
@@ -912,8 +912,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:qinetiq",
@@ -928,8 +928,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:kraken-tech",
@@ -944,8 +944,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:vf-corporation-vdp",
@@ -960,8 +960,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:experian",
@@ -976,8 +976,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ferrero",
@@ -992,8 +992,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:baird_vdp",
@@ -1008,8 +1008,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:dust",
@@ -1024,8 +1024,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:msci",
@@ -1040,8 +1040,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hotmartvdp",
@@ -1056,8 +1056,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:whoop_bug_bounty",
@@ -1072,8 +1072,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hubspot",
@@ -1088,8 +1088,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:alibaba_vdp",
@@ -1104,8 +1104,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:oppo_bbp",
@@ -1120,8 +1120,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bill_vdp",
@@ -1136,8 +1136,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bcny",
@@ -1152,8 +1152,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:penn_entertainment",
@@ -1168,8 +1168,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:verily_life_sciences",
@@ -1184,8 +1184,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:neon_bbp",
@@ -1200,8 +1200,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bumba_bbp",
@@ -1216,8 +1216,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:starbucks_japan",
@@ -1232,8 +1232,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:starbucks_china",
@@ -1248,8 +1248,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:adevinta_vdp",
@@ -1264,8 +1264,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:recreation_gov_vdp",
@@ -1280,8 +1280,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:syfe_bbp",
@@ -1296,8 +1296,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:pepsico_vdp",
@@ -1312,8 +1312,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:aws_vdp",
@@ -1328,8 +1328,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nba-public",
@@ -1344,8 +1344,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hpe_vdp",
@@ -1360,8 +1360,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:supabase",
@@ -1376,8 +1376,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:finnair_vdp",
@@ -1392,8 +1392,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:liverpool_victoria",
@@ -1408,8 +1408,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:6sense-vdp",
@@ -1424,8 +1424,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mintel",
@@ -1440,8 +1440,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:circle-bbp",
@@ -1456,8 +1456,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:lpl_financial-vdp",
@@ -1472,8 +1472,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:peloton",
@@ -1488,8 +1488,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:varonis",
@@ -1504,8 +1504,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:unico_idtech",
@@ -1520,8 +1520,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:walt_io",
@@ -1536,8 +1536,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tomtom",
@@ -1552,8 +1552,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:singlestore",
@@ -1568,8 +1568,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:lowes",
@@ -1584,8 +1584,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:rei_vdp",
@@ -1600,8 +1600,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:chia_network",
@@ -1616,8 +1616,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:corebridge_financial",
@@ -1632,8 +1632,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:3cx",
@@ -1648,8 +1648,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:interco_vdp",
@@ -1664,8 +1664,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:privy-bbp",
@@ -1680,8 +1680,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:dailypay_vdp",
@@ -1696,8 +1696,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:netflix",
@@ -1712,8 +1712,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:transunion",
@@ -1728,8 +1728,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wellhive",
@@ -1744,8 +1744,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:23andme_bbp",
@@ -1760,8 +1760,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:aeromexico_vdp",
@@ -1776,8 +1776,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:audible",
@@ -1792,8 +1792,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:temu",
@@ -1808,8 +1808,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bybit_fintech",
@@ -1824,8 +1824,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:trip_com",
@@ -1840,8 +1840,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bykea",
@@ -1856,8 +1856,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:anthropic",
@@ -1872,8 +1872,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:inditex",
@@ -1888,8 +1888,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:aon",
@@ -1904,8 +1904,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:oaknorth_bank",
@@ -1920,8 +1920,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:aven_response",
@@ -1936,8 +1936,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:visa",
@@ -1952,8 +1952,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:brightspeed",
@@ -1968,8 +1968,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:toolsforhumanity",
@@ -1984,8 +1984,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:alshaya",
@@ -2000,8 +2000,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ring",
@@ -2016,8 +2016,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:truist_financial",
@@ -2032,8 +2032,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:six-group",
@@ -2048,8 +2048,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:anker",
@@ -2064,8 +2064,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:eero",
@@ -2080,8 +2080,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:fertitta_entertainment",
@@ -2096,8 +2096,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:stripchat",
@@ -2112,8 +2112,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:redox_bbp",
@@ -2128,8 +2128,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:okg",
@@ -2144,8 +2144,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wisdomtree",
@@ -2160,8 +2160,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:pornbox",
@@ -2176,8 +2176,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tron_dao",
@@ -2192,8 +2192,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:superbet",
@@ -2208,8 +2208,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:abn_amro_vdp",
@@ -2224,8 +2224,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:magic-eden",
@@ -2240,8 +2240,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:prudential-financial",
@@ -2256,8 +2256,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:boozt",
@@ -2272,8 +2272,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:us-department-of-state",
@@ -2288,8 +2288,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:vodafone_oman",
@@ -2304,8 +2304,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:vercel",
@@ -2320,8 +2320,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:kkr_vdp",
@@ -2336,8 +2336,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:intuit_rdp",
@@ -2352,8 +2352,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:indrive",
@@ -2368,8 +2368,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:rei_bbp",
@@ -2384,8 +2384,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mergify",
@@ -2400,8 +2400,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:arkose_labs",
@@ -2416,8 +2416,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:productboard",
@@ -2432,8 +2432,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:abb",
@@ -2448,8 +2448,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:avalara",
@@ -2464,8 +2464,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:alsco",
@@ -2480,8 +2480,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:abercrombie_fitch_bbp",
@@ -2496,8 +2496,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:abercrombie_fitch",
@@ -2512,8 +2512,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:city_of_los_angeles_vdp",
@@ -2528,8 +2528,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:resmed",
@@ -2544,8 +2544,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:yuga_labs",
@@ -2560,8 +2560,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:modern_treasury",
@@ -2576,8 +2576,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:notion",
@@ -2592,8 +2592,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:daimler_truck",
@@ -2608,8 +2608,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:canada_goose_inc",
@@ -2624,8 +2624,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:monarch_money",
@@ -2640,8 +2640,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:clarivate",
@@ -2656,8 +2656,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:render",
@@ -2672,8 +2672,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:floqast",
@@ -2688,8 +2688,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:callsign",
@@ -2704,8 +2704,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:palantir_public",
@@ -2720,8 +2720,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ro",
@@ -2736,8 +2736,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:unitigroup",
@@ -2752,8 +2752,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mongodb",
@@ -2768,8 +2768,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ripio",
@@ -2784,8 +2784,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:deribit",
@@ -2800,8 +2800,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:fidelity",
@@ -2816,8 +2816,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:sorare",
@@ -2832,8 +2832,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:fresenius",
@@ -2848,8 +2848,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:caterpillar",
@@ -2864,8 +2864,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:disney",
@@ -2880,8 +2880,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:alohi",
@@ -2896,8 +2896,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:arc-bbp",
@@ -2912,8 +2912,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hilton",
@@ -2928,8 +2928,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:gymshark",
@@ -2944,8 +2944,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:moov",
@@ -2960,8 +2960,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:vodafone",
@@ -2976,8 +2976,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:compass-bbp",
@@ -2992,8 +2992,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:corporatetools",
@@ -3008,8 +3008,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wellsfargo-bbp",
@@ -3024,8 +3024,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:allegion",
@@ -3040,8 +3040,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wickr",
@@ -3056,8 +3056,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:pagerduty",
@@ -3072,8 +3072,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:oanda",
@@ -3088,8 +3088,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:payoneer",
@@ -3104,8 +3104,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tesco",
@@ -3120,8 +3120,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:planet-labs",
@@ -3136,8 +3136,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:moonpay",
@@ -3152,8 +3152,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:divvy-homes",
@@ -3168,8 +3168,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:koho",
@@ -3184,8 +3184,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:veeam",
@@ -3200,8 +3200,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:redis-vdp",
@@ -3216,8 +3216,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:inspectorio",
@@ -3232,8 +3232,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:capital-one-bounty",
@@ -3248,8 +3248,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:apnic",
@@ -3264,8 +3264,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:blend-labs",
@@ -3280,8 +3280,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:razorpay",
@@ -3296,8 +3296,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hy-vee",
@@ -3312,8 +3312,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:zooplus",
@@ -3328,8 +3328,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tenable",
@@ -3344,8 +3344,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:newegg",
@@ -3360,8 +3360,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:octopus-energy",
@@ -3376,8 +3376,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:semtech",
@@ -3392,8 +3392,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:fastly-vdp",
@@ -3408,8 +3408,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:servicenow-disclosure",
@@ -3424,8 +3424,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:zurich-insurance",
@@ -3440,8 +3440,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:krisp",
@@ -3456,8 +3456,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:whatnot",
@@ -3472,8 +3472,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:latamairlines",
@@ -3488,8 +3488,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:khealth",
@@ -3504,8 +3504,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:smtp2go",
@@ -3520,8 +3520,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:jetblue",
@@ -3536,8 +3536,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nominet",
@@ -3552,8 +3552,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:fiserv",
@@ -3568,8 +3568,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ups",
@@ -3584,8 +3584,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:playtika",
@@ -3600,8 +3600,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:beiersdorf",
@@ -3616,8 +3616,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:john-deere",
@@ -3632,8 +3632,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:trendyol",
@@ -3648,8 +3648,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mtb",
@@ -3664,8 +3664,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:dib-vdp",
@@ -3680,8 +3680,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:blackrock",
@@ -3696,8 +3696,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:costco",
@@ -3712,8 +3712,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:on",
@@ -3728,8 +3728,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hypr-corp",
@@ -3744,8 +3744,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mars",
@@ -3760,8 +3760,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:who-covid-19-mobile-app",
@@ -3776,8 +3776,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:stripe",
@@ -3792,8 +3792,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:pfizer",
@@ -3808,8 +3808,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:emoney-advisor",
@@ -3824,8 +3824,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:paystack-vdp",
@@ -3840,8 +3840,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:judgeme",
@@ -3856,8 +3856,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:r3",
@@ -3872,8 +3872,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:cbre",
@@ -3888,8 +3888,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:doppler",
@@ -3904,8 +3904,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:grindr",
@@ -3920,8 +3920,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:csg-public",
@@ -3936,8 +3936,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:xvideos",
@@ -3952,8 +3952,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:anywhererealestate",
@@ -3968,8 +3968,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ohiosecretaryofstate",
@@ -3984,8 +3984,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:openmage",
@@ -4000,8 +4000,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:8x8-bounty",
@@ -4016,8 +4016,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tiktok",
@@ -4032,8 +4032,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:aig",
@@ -4048,8 +4048,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:finra",
@@ -4064,8 +4064,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:polygon-technology",
@@ -4080,8 +4080,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:cognizant",
@@ -4096,8 +4096,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:vendasta",
@@ -4112,8 +4112,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:figma",
@@ -4128,8 +4128,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mendix",
@@ -4144,8 +4144,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:amazonvrp",
@@ -4160,8 +4160,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:cs_money",
@@ -4176,8 +4176,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:cedars-sinai",
@@ -4192,8 +4192,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hostinger",
@@ -4208,8 +4208,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:shutterfly_vdp",
@@ -4224,8 +4224,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:usps",
@@ -4240,8 +4240,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:shein",
@@ -4256,8 +4256,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:navient_solutions",
@@ -4272,8 +4272,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:stagingdoteverydotorg",
@@ -4288,8 +4288,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:td-bank",
@@ -4304,8 +4304,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:flexport_vdp",
@@ -4320,8 +4320,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:thnks",
@@ -4336,8 +4336,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:myndr",
@@ -4352,8 +4352,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:faraday_inc",
@@ -4368,8 +4368,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:playstation",
@@ -4384,8 +4384,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:insulet_corporation",
@@ -4400,8 +4400,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:simple_poll",
@@ -4416,8 +4416,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:pubg",
@@ -4432,8 +4432,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:picsart",
@@ -4448,8 +4448,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:evernote",
@@ -4464,8 +4464,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:box_private",
@@ -4480,8 +4480,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hcl_software",
@@ -4496,8 +4496,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bestbuy",
@@ -4512,8 +4512,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:stripo",
@@ -4528,8 +4528,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:lemlist",
@@ -4544,8 +4544,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:exodus",
@@ -4560,8 +4560,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:keybank",
@@ -4576,8 +4576,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:gmelius",
@@ -4592,8 +4592,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:thomsonreuters-public",
@@ -4608,8 +4608,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:streak_com",
@@ -4624,8 +4624,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:palo_alto_software",
@@ -4640,8 +4640,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mtn_group",
@@ -4656,8 +4656,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:kubernetes",
@@ -4672,8 +4672,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:coinspot",
@@ -4688,8 +4688,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:equifax",
@@ -4704,8 +4704,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:forescout_technologies",
@@ -4720,8 +4720,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:att",
@@ -4736,8 +4736,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:lark_technologies",
@@ -4752,8 +4752,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:top_echelon_software",
@@ -4768,8 +4768,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:worklytics",
@@ -4784,8 +4784,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:defectdojo",
@@ -4800,8 +4800,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:trellix",
@@ -4816,8 +4816,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:curl",
@@ -4832,8 +4832,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ridewithvia",
@@ -4848,8 +4848,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:xiaomi",
@@ -4864,8 +4864,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:starling_bank",
@@ -4880,8 +4880,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:central-security-project",
@@ -4896,8 +4896,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:capital-one",
@@ -4912,8 +4912,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:msd",
@@ -4928,8 +4928,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:early_warning",
@@ -4944,8 +4944,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:instacart",
@@ -4960,8 +4960,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ford",
@@ -4976,8 +4976,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:fronthq",
@@ -4992,8 +4992,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:creditkarma",
@@ -5008,8 +5008,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:mercadolibre",
@@ -5024,8 +5024,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:urbancompany",
@@ -5040,8 +5040,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:remitly",
@@ -5056,8 +5056,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:expediagroup",
@@ -5072,8 +5072,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nutanix",
@@ -5088,8 +5088,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:s-pankki",
@@ -5104,8 +5104,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:flickr",
@@ -5120,8 +5120,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nisc",
@@ -5136,8 +5136,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:logitech",
@@ -5152,8 +5152,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:marriott",
@@ -5168,8 +5168,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:hyatt",
@@ -5184,8 +5184,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:flipkart",
@@ -5200,8 +5200,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:acronis",
@@ -5216,8 +5216,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:chainlink",
@@ -5232,8 +5232,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:paypal",
@@ -5248,8 +5248,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:chaturbate",
@@ -5264,8 +5264,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:pixiv",
@@ -5280,8 +5280,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ibm",
@@ -5296,8 +5296,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:arkadiyt-projects",
@@ -5312,8 +5312,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:duckduckgo",
@@ -5328,8 +5328,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:affirm",
@@ -5344,8 +5344,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:crypto",
@@ -5360,8 +5360,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:goodrx",
@@ -5376,8 +5376,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nodejs",
@@ -5392,8 +5392,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:pingidentity",
@@ -5408,8 +5408,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:flutteruki",
@@ -5424,8 +5424,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:toyota",
@@ -5440,8 +5440,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bitmex",
@@ -5456,8 +5456,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:crowdstrike",
@@ -5472,8 +5472,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:databricks",
@@ -5488,8 +5488,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:coalition",
@@ -5504,8 +5504,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:elastic",
@@ -5520,8 +5520,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:goldmansachs",
@@ -5536,8 +5536,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:yoti",
@@ -5552,8 +5552,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:valve",
@@ -5568,8 +5568,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:epicgames",
@@ -5584,8 +5584,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:sony",
@@ -5600,8 +5600,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:superhuman",
@@ -5616,8 +5616,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:autodesk",
@@ -5632,8 +5632,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:monero",
@@ -5648,8 +5648,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bitwarden",
@@ -5664,8 +5664,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:oportun_vdp",
@@ -5680,8 +5680,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wakatime",
@@ -5696,8 +5696,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bumble",
@@ -5712,24 +5712,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
-    },
-    {
-      "id": "hackerone:omise",
-      "platform": "hackerone",
-      "program_url": "https://hackerone.com/omise",
-      "organization_name": "Omise",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": null,
-        "max": null,
-        "currency": null,
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:spotify",
@@ -5744,8 +5728,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:roblox",
@@ -5760,8 +5744,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:stellar",
@@ -5776,24 +5760,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
-    },
-    {
-      "id": "hackerone:dyson",
-      "platform": "hackerone",
-      "program_url": "https://hackerone.com/dyson",
-      "organization_name": "Dyson",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": null,
-        "max": null,
-        "currency": null,
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:disclosure-assistance",
@@ -5808,8 +5776,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:lyst",
@@ -5824,8 +5792,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:kiwicom",
@@ -5840,8 +5808,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:discourse",
@@ -5856,8 +5824,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nintendo",
@@ -5872,8 +5840,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:deptofdefense",
@@ -5888,8 +5856,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:plaid",
@@ -5904,8 +5872,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:semrush",
@@ -5920,8 +5888,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:quora",
@@ -5936,24 +5904,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
-    },
-    {
-      "id": "hackerone:brave",
-      "platform": "hackerone",
-      "program_url": "https://hackerone.com/brave",
-      "organization_name": "Brave Software",
-      "contact_urls": [],
-      "category": "bug_bounty",
-      "rewards": {
-        "min": null,
-        "max": null,
-        "currency": null,
-        "offers_bounties": true
-      },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:portswigger",
@@ -5968,8 +5920,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:rubygems",
@@ -5984,8 +5936,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:files",
@@ -6000,8 +5952,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:owox",
@@ -6016,8 +5968,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:exness",
@@ -6032,8 +5984,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:scopely",
@@ -6048,8 +6000,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wordpress",
@@ -6064,8 +6016,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:gocd",
@@ -6080,8 +6032,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:nextcloud",
@@ -6096,8 +6048,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:starbucks",
@@ -6112,8 +6064,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ruby",
@@ -6128,8 +6080,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:rockstargames",
@@ -6144,8 +6096,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:github",
@@ -6160,8 +6112,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:wealthsimple",
@@ -6176,8 +6128,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:eternal",
@@ -6192,8 +6144,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:gm",
@@ -6208,8 +6160,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:torproject",
@@ -6224,8 +6176,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:deriv",
@@ -6240,8 +6192,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:tinder",
@@ -6256,8 +6208,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:fetlife",
@@ -6272,8 +6224,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:versioncake",
@@ -6288,8 +6240,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:grab",
@@ -6304,8 +6256,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:cert",
@@ -6320,8 +6272,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:coinmate",
@@ -6336,8 +6288,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:clear",
@@ -6352,8 +6304,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:revive_adserver",
@@ -6368,8 +6320,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:moneybird",
@@ -6384,8 +6336,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:coursera",
@@ -6400,8 +6352,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:udemy",
@@ -6416,8 +6368,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:kayak",
@@ -6432,8 +6384,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:basecamp",
@@ -6448,8 +6400,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:shopify",
@@ -6464,8 +6416,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ips",
@@ -6480,8 +6432,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:airbnb",
@@ -6496,8 +6448,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:bookingcom",
@@ -6512,8 +6464,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:airtable",
@@ -6528,8 +6480,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:formassembly",
@@ -6544,8 +6496,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:ui",
@@ -6560,8 +6512,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:snapchat",
@@ -6576,8 +6528,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:priceline",
@@ -6592,8 +6544,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:yelp",
@@ -6608,8 +6560,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:vimeo",
@@ -6624,8 +6576,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:linkedin",
@@ -6640,8 +6592,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:greenhouse",
@@ -6656,8 +6608,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:expressionengine",
@@ -6672,8 +6624,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:gitlab",
@@ -6688,8 +6640,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:spacexsi",
@@ -6704,8 +6656,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:cloudflare",
@@ -6720,8 +6672,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:automattic",
@@ -6736,8 +6688,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:khanacademy",
@@ -6752,8 +6704,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:coinbase",
@@ -6768,8 +6720,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:concretecms",
@@ -6784,8 +6736,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:phabricator",
@@ -6800,8 +6752,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:rails",
@@ -6816,8 +6768,8 @@
         "currency": null,
         "offers_bounties": false
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     },
     {
       "id": "hackerone:security",
@@ -6832,8 +6784,8 @@
         "currency": null,
         "offers_bounties": true
       },
-      "last_updated": "2026-12-24T02:11:59.109Z",
-      "discovered_at": "2026-12-24T02:11:59.109Z"
+      "last_updated": "2026-12-25T02:12:17.892Z",
+      "discovered_at": "2026-12-25T02:12:17.892Z"
     }
   ]
 }
